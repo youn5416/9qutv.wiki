@@ -1,22 +1,13 @@
 ******** ### **注意：请使用谷歌浏览器访问本站！
 
-2019年01月14日废柴网最新地址：
+9区TV最新地址：
 
-http://fcww10.com
+[http://9qukk4.club](http://9qukk4.club)
 
-https://fcww9.com
+[http://9qukk3.club](http://9qukk4.club)
 
-https://fcww8.com
+[http://9qutv.info/](http://9qutv.info/)
 
-如以上网址无法打开，请发邮件到：fcwporn@gmail.com反馈。请收藏这个地址。
+如以上网址无法打开，请发邮件到：反馈。请收藏这个地址。
 
-最新当网址也。柯林斯失效使用免费翻墙工具访问本站。
-
- 第1页
-
-Find a Page…
-家
-在本地克隆此Wiki
-
-https://github.com/fcwporn/-.wiki.git
-©2019 GitHub，Inc。
+最新当网址也。柯林斯失效使用[免费翻墙工具](http://www.baacloud50.com/)访问本站。
